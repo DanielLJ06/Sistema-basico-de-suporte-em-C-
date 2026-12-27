@@ -119,16 +119,15 @@ Estado: Em Uso
 ---
 
 ## 🔮 Próximos Passos (Melhorias Futuras)
-
-* [ ] Adicionar opção para atualizar o status de um equipamento já cadastrado (ex: mover de *Em Manutenção* para *Disponível*).
-* [ ] Implementar registro de data e hora (*timestamp*) nas movimentações para auditoria de suporte.
-* [ ] Refatorar as estruturas para Orientação a Objetos utilizando classes (`Equipamento` e `SistemaSuporte`).
+Adicionar opção para atualizar o status de um equipamento já cadastrado (ex: mover de *Em Manutenção* para *Disponível*).
+Implementar registro de data e hora (*timestamp*) nas movimentações para auditoria de suporte.
+Refatorar as estruturas para Orientação a Objetos utilizando classes (`Equipamento` e `SistemaSuporte`).
 
 ---
 
 ## 👤 Autor
 
-Desenvolvido por **[Seu Nome]** — Estudante de Computação focado em desenvolvimento de software, resolução de problemas e infraestrutura.
+Desenvolvido por Daniel Langner Jager — Estudante de Computação focado em desenvolvimento de software, resolução de problemas e infraestrutura.
 
 * **GitHub:** [https://github.com](https://github.com)
 * **LinkedIn:** [https://linkedin.com](https://linkedin.com)
